@@ -1,0 +1,50 @@
+#########################################
+### Gods, Games, and Preservation
+### Benjamin Grant Purzycki
+#########################################
+
+### Prelims
+setwd("")
+
+library(AnthroTools)
+library(brms)
+library(ordbetareg)
+
+d <- read.csv("FL10.csv", header = T, fileEncoding = "latin1")
+dd <- read.csv("CERC_WaveII_public_V1.0.csv", header = T)
+dd <- dd[dd$SITE == "Tyva Republic",]
+
+### Free-list data
+#labsH <- c("Subj", "Order", "HC")
+labsA <- c("Subj", "Order", "ACR")
+#LGHs <- d[labsH]
+LGAs <- d[labsA]
+
+#LGHs <- LGHs[complete.cases(LGHs), ]
+LGAs <- LGAs[complete.cases(LGAs), ]
+
+#LGHs <- CalculateSalience(LGHs, Subj = "Subj", Order = "Order", CODE = "HC", Salience = "H.S")
+LGAs <- CalculateSalience(LGAs, Subj = "Subj", Order = "Order", CODE = "ACR", Salience = "A.S")
+
+#salLH <- FreeListTable(LGHs, Subj = "Subj", Order = "Order", CODE = "HC", Salience = "H.S", tableType = "MAX_SALIENCE")
+salLA <- FreeListTable(LGAs, Subj = "Subj", Order = "Order", CODE = "ACR", Salience = "A.S", tableType = "MAX_SALIENCE")
+
+#H.unc <- SalienceOrdBeta(salLH, var_sel = "TOP", 
+#                         top = 8, seed = 777, IDs_first = TRUE)
+A.unc <- SalienceOrdBeta(salLA, var_sel = "TOP", 
+                         top = 8, seed = 777, IDs_first = TRUE)
+
+#resH <- SalienceEstimateSummary(H.unc, quantiles = c(0.025, 0.5, 0.975)) 
+resA <- SalienceEstimateSummary(A.unc, quantiles = c(0.025, 0.5, 0.975)) 
+
+#LGHS <- SalienceByCode(LGHs, Subj = "Subj", CODE = "HC", Salience = "H.S", dealWithDoubles = "MAX")
+LGAS <- SalienceByCode(LGAs, Subj = "Subj", CODE = "ACR", Salience = "A.S", dealWithDoubles = "MAX")
+
+par(mar = c(0, 0, 0, 0), mfrow = c(1, 1))
+FlowerPlotIntervals(SmithsS = LGAS, S_uncert = resA, label = "angers spirits") 
+
+### Scale data
+table(dd$LGPUNISH)/sum(table(dd$LGPUNISH))
+table(dd$LGDIE)/sum(table(dd$LGDIE))
+table(dd$LGFEEL)/sum(table(dd$LGFEEL))
+table(dd$LGSEE)/sum(table(dd$LGSEE))
