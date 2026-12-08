@@ -1,0 +1,583 @@
+Version,Subj,Order,GOOD,GC,BAD,BC,HAPPY,HC,ANGRY,AC,ACR
+1,4,9,NA,NA,NA,NA,NA,NA,ignoring them,moral,disrepect
+2,122,3,protecting little things,protective of nature,envious,envious,love of homeland,nation,not respecting cher eezi,moral,disrepect
+3,210,2,disciplined,diciplined,liar,untrusworthy,"tea sprinkle, ",ritual,not respecting fire,moral,disrepect
+3,230,1,wrestles,strong,greediness,greedy,respecting the cher eezi,respect,doing bad things to them,moral,disrepect
+1,4,7,having a strong relationship with family,family,laziness,lazy,NA,NA,not praying,not praying,disrepect
+3,202,4,helpful,helpful,impudent,disrespect,"tie kadak to suburgans, ",ritual,not praying for homeland,not praying,disrepect
+1,1,2,illegible,miscellaneous,drugs,drugs,religious,pray,absence of religion,religion,disrepect
+1,2,1,respect,respectful,falsity,untrusworthy,santification rituals of place,ritual,no respecting religion,religion,disrepect
+1,4,3,respect,respectful,gossip,gossip,asking,respect,not respecting religion,religion,disrepect
+1,4,8,NA,NA,talkativeness,blabberer,NA,NA,not believing,religion,disrepect
+1,8,4,patriotic,nation,self-interest,conceit,NA,NA,absence of religiosity,religion,disrepect
+2,105,8,knowledgeable/scientific,intelligent,greedy,greedy,NA,NA,believing in the spirits of animals,religion,disrepect
+3,216,4,respectful,respectful,fake/two-faced,untrusworthy,sanctification,ritual,not believing,religion,disrepect
+3,224,1,smart,intelligent,envious,envious,Shamans-lamas,shaman,"not believing in the earth, sky masters",religion,disrepect
+1,2,3,ready to help,helpful,covetousness,covetousness,not to make a noise,not being loud,drinking,alcohol,drugs
+1,4,5,"pleasing, nice",friendly/happy,impudent,disrespect,offering,ritual,drinking,alcohol,drugs
+1,5,4,good breeding,well-raised,egoism,conceit,not to pollute,ecology,drinking,alcohol,drugs
+1,6,3,intelligent,intelligent,greediness,greedy,offering food,ritual,drinking,alcohol,drugs
+1,8,3,kind-hearted,kind,falsity,untrusworthy,taking care of animals and plants,ecology,drinking,alcohol,drugs
+1,12,2,courage,brave,theft,untrusworthy,offering differeint kind of food,ritual,drinking alcohol at the sacred places,alcohol,drugs
+1,14,2,NA,NA,NA,NA,taking care of nature,ecology,drinking alcohol,alcohol,drugs
+1,27,1,kind-heartedness,kind,laziness,lazy,sanctification rituals,ritual,drinking alcohol,alcohol,drugs
+1,29,4,respectful of elders,respectful,theft,untrusworthy,NA,NA,getting drunk,alcohol,drugs
+1,34,1,modest,modest,greediness,greedy,not killing animals,ecology,drinking alcohol at places with a master,alcohol,drugs
+1,36,7,definite/confident path,confident,not knowing families sacred rites,lacks knowledge,dirtying nature way/path,ecology,drinking alcohol,alcohol,drugs
+1,41,2,family oriented,family,rude/sharp-tongued,disrespect,keeping the place clean,ecology,drinks,alcohol,drugs
+2,105,5,strong relationships,friendly/happy,black intentions,bad intentions,NA,NA,drinks,alcohol,drugs
+2,118,2,respectful,respectful,liar,untrusworthy,pray,pray,drinking araga,alcohol,drugs
+2,119,1,knows customs,intelligent,not knowing homeland's history,lacks knowledge,burning incense,fire/ritual,drinking araga at the place,alcohol,drugs
+2,122,1,Modest,modest,drinks,alcohol,food sprinkle,ritual,drinks,alcohol,drugs
+3,201,2,talented,talented,lazy,lazy,milk sprinkle,ritual,drinks,alcohol,drugs
+3,203,1,Modest,modest,drinks,alcohol,making a sacrifice to the world,ritual,"drinking alcohol at the place, ",alcohol,drugs
+3,215,4,NA,NA,NA,NA,respect,respect,drinking araga,alcohol,drugs
+3,224,3,hard-working,hard-working,dark conscience/black hearted,bad conscience,believing people,belief,drunk,alcohol,drugs
+3,215,5,NA,NA,NA,NA,believing,belief,can’t smoke,smoking,drugs
+1,1,3,hard-working,hard-working,hard-heartedness,cold,NA,NA,arzhaan pollution,conservation,ecology
+1,2,2,kindness,kind,greediness,greedy,offering,ritual,pollution,conservation,ecology
+1,2,5,diligent,hard-working,cruelty,cruel,making stops at ovaas,ritual,wasting animals and wood,conservation,ecology
+1,4,1,industrious,hard-working,falsity,untrusworthy,santification rituals of place,ritual,pollution,conservation,ecology
+1,5,1,kindness,kind,impudent,disrespect,offering food,ritual,pollution,conservation,ecology
+1,6,1,kindness,kind,falsity,untrusworthy,respect,respect,pollution,conservation,ecology
+1,7,2,helpfullness,helpful,smoking,smokes,offering food to the land,ritual,pollution,conservation,ecology
+1,8,1,modest,modest,alchoholism,alcohol,keeping pure aarzhans,ecology,wasting nature,conservation,ecology
+1,8,2,respectful,respectful,theft,untrusworthy,santification rituals of place,ritual,pollution of arzhaan waters,conservation,ecology
+1,11,1,industrious,hard-working,envy,envious,to sprinkle food,ritual,"to spit on the land, pollute it",conservation,ecology
+1,11,2,well-bred,well-raised,greediness,greedy,sanctification ritual of ovaa,ritual,pollution of sacred places,conservation,ecology
+1,11,3,hatred against falsehood,principled,cruelty,cruel,sanctification ritual of water,ritual,wasting sacred animals,conservation,ecology
+1,11,4,kindness,kind,studpidity,lacks knowledge,asking permission to hunt,respect,wasting some land resources,conservation,ecology
+1,12,1,kindness,kind,alcohol,alcohol,praying,pray,pollution,conservation,ecology
+1,17,2,kind,kind,laziness,lazy,putting the flags of high spirit on the top of the mountains (to make spirit high) on high places,ritual,"water pollution, going to the toilet by the river",conservation,ecology
+1,27,2,helpful,helpful,wild/unsociable,reckless,NA,NA,wasting nature,conservation,ecology
+1,29,1,not cruel,kind,liar,untrusworthy,food offering,ritual,polluting,conservation,ecology
+1,33,1,"loves to do hard work, energetic (work)-brave way/path",hard-working,liar,untrusworthy,"pollution (not polluting the land, lakes and places)",ecology,"pollution (polluting the place/lakes, leaving garbage)",conservation,ecology
+1,36,2,knowing your people's/ancestors' history,intelligent,greedy,greedy,keep elders' fires going,fire,"Rivers, streams, lakes contaminate/soil",conservation,ecology
+1,36,4,friendly,friendly/happy,"foolish, stupid",lacks knowledge,make scheduled prayers,pray,cutting down a sacred tree for your own use,conservation,ecology
+2,102,1,honest,honest,envious,envious,believing,belief,wasteful,conservation,ecology
+2,105,1,good conscience,good conscience,lazy,lazy,"making offerings of aash-chem in prayer for the world, ",ritual,"polluting the sacred place, head waters, ovaa",conservation,ecology
+2,105,6,articulate,intelligent,back-biting,untrusworthy,NA,NA,throw garbage,conservation,ecology
+2,118,1,disciplined,diciplined,drinks,alcohol,milky tea and milk sprinkle,ritual,"at ovaa, at arzhaan littering",conservation,ecology
+2,123,2,hard-working,hard-working,doesn’t work,lazy,not leaving garbage,ecology,taking a lot of wood/stone,conservation,ecology
+2,128,1,Doesn’t drink,alcohol,drinks,alcohol,offer incense,ritual,water contaminate/soil; ,conservation,ecology
+2,130,2,greedy not,not greedy,greedy,greedy,sanctification,ritual,rivers-lakes contaminate/soil,conservation,ecology
+2,131,1,Definite/confident,confident,liar,untrusworthy,doing prayers,pray,Rivers contaminate/soil,conservation,ecology
+2,134,3,helpful,helpful,envious,envious,keeping the place clean,ecology,polluting the arzhaan waters,conservation,ecology
+3,201,3,quick,miscellaneous,impudent,disrespect,keep Buddhist icons/shrines/pictures/etc.,ritual,throw garbage,conservation,ecology
+3,209,1,good conscience,good conscience,drinks,alcohol,incense offering,ritual,throw garbage,conservation,ecology
+3,210,5,helpful,helpful,shy/cowardly,cowardice,NA,NA,wasteful,conservation,ecology
+3,213,1,helpful,helpful,turning your back on family,no family connection,with toc-karak food sprinkle,ritual,polluting arzhaan-headwaters,conservation,ecology
+3,217,3,studious/industrious,hard-working,lazy,lazy,"headwater, tree sanctification",ritual,polluting the mountain pass,conservation,ecology
+3,225,4,loves homeland,nation,NA,NA,NA,NA,wasteful,conservation,ecology
+3,228,1,good conscience,good conscience,cruel,cruel,offering food,ritual,throw garbage,conservation,ecology
+1,7,8,courage,brave,irrascibility,angry,NA,NA,leaving fire without putting it out,ecology,ecology
+1,14,1,NA,NA,NA,NA,following their religion,religion,not take care of the nature,ecology,ecology
+1,17,1,respectful,respectful,cruelty,cruel,sanctification rituals,ritual,nature pollution,ecology,ecology
+1,17,3,helpful,helpful,falsity,untrusworthy,shamanic invocations,shaman,cutting trees without any limit,ecology,ecology
+1,18,1,industry,hard-working,drinking alcohol,alcohol,"praying at the passes, taking care of them",pray,nature pollution,ecology,ecology
+1,23,1,politeness,kind,they've forgotten their traditions,lacks knowledge,burnt offering ritual,fire/ritual,nature pollution,ecology,ecology
+1,23,3,respectful,respectful,disrespect for older people,disrespect,water and ovaa sanctification ritual,ritual,breaking trees,ecology,ecology
+1,24,1,industry,hard-working,laziness,lazy,food sprinkling,ritual,land pollution,ecology,ecology
+1,24,3,energetic,hard-working,greediness,greedy,shamanic invocations for the land spirits,shaman,leaving garbage,ecology,ecology
+1,25,1,honest,honest,talkativeness,blabberer,being careful to nature/taking care,ecology,not being careful with nature,ecology,ecology
+1,28,2,helpful,helpful,unpurposefulness,apathetic,respecting and making them happy,respect,native land pollution,ecology,ecology
+1,29,2,hard-working,hard-working,shy/cowardly,cowardice,saying respectful words,respect,pissing in the water,ecology,ecology
+1,29,3,loves life,friendly/happy,suck-up/ass-kiss,suck-up,not littering at the place,ecology,mutilate/defecate/defile the place,ecology,ecology
+1,33,2,honest way/path,honest,"doesn’t love hard work, lazy, suck-up/ass-kiss",lazy,"not making a (big) fire, not littering",fire/ecology,making a (big) fire,ecology,ecology
+1,33,3,not a liar,honest,not devoted to elders' words,disrespect,"not cutting wet trees, not picking flowers",ecology,"cutting wet trees, picking flowers",ecology,ecology
+1,34,2,helpful,helpful,cunning,untrusworthy,not speaking loudly,not being loud,not keeping places with masters clean,ecology,ecology
+1,36,6,helpful,helpful,hastily/carelessly (only thinking of yourself),conceit,taking berries and pinecones out of season,ecology,not keeping the place clean ,ecology,ecology
+1,36,8,honest,honest,youthful resistance,miscellaneous,NA,NA,throwing cigarettes,ecology,ecology
+1,36,10,hospitable  ,hospitable,greedy path,greedy,NA,NA,not to break sticks when on horse or out with herds,ecology,ecology
+1,39,2,Pure conscience/pure hearted,good conscience,NA,NA,sanctifying nature,ritual,dirtying the rivers,ecology,ecology
+1,39,3,Well-behaved-disciplined,well-raised,NA,NA,not dirtying headwaters,ecology,hunting/fishing too many animals,ecology,ecology
+2,101,1,compassionate,compassionate,envious,envious,I don’t know,I don't know,"contamination of the place, water, and soil",ecology,ecology
+2,101,3,honorable,honorable,tendency toward araga,alcohol,NA,NA,breaking branches and stones,ecology,ecology
+2,101,4,not influenced by bad things,principled,two-faced,untrusworthy,NA,NA,carving on trees,ecology,ecology
+2,102,2,strong,strong,back-biting,untrusworthy,attentive,respect,no protecting fish an animals,ecology,ecology
+2,116,1,deserving,deserving,drunk,alcohol,observe Tuvan customs/rites,ritual,dirtying nature,ecology,ecology
+2,119,2,respecting elders,respectful,not knowing the rites,lacks knowledge,cleaning up ovaa,ecology,contaminate/soil,ecology,ecology
+2,121,1,balanced,balance,liar,untrusworthy,prayer,pray,making everything dirty,ecology,ecology
+2,121,2,brave ,brave,greedy,greedy,faith,belief,contaminate/soil,ecology,ecology
+2,121,3,energetic (work),hard-working,black intentions,bad intentions,NA,NA,destruction,ecology,ecology
+2,121,4,adroit,adroit,back-biting,untrusworthy,NA,NA,litter,ecology,ecology
+2,122,4,sensitive,kind,NA,NA,honoring homeland,nation,not protecting one’s homeland way/path,ecology,ecology
+2,123,1,Doesn’t drink,alcohol,drinks,alcohol,ovaa sanctification,ritual,hunting too many animals,ecology,ecology
+2,125,1,Honest,honest,drinks a lot,alcohol,ovaa sanctification,ritual,littering,ecology,ecology
+2,125,2,soft,modest,angry,angry,burn incense,fire/ritual,destroying poplars,ecology,ecology
+2,125,3,doesn’t drink a lot,alcohol,lazy,lazy,not littering the ovaa,ecology,litter,ecology,ecology
+2,128,2,"respectful to big people, ",respectful,lazy,lazy,ovaa sanctification,ritual,"breaking branches on bushes, wood, rocks",ecology,ecology
+2,128,3,modest/good soul,modest,not respectful of nation,disrespect,sanctify head waters,ritual,contaminating nature,ecology,ecology
+2,131,2,honest,honest,unwavering,miscellaneous,burning incense,fire/ritual,digging/defiling the ovaa,ecology,ecology
+2,134,1,honest,honest,thief,untrusworthy,cleanly stop at Arzhaan waters,ecology,killing too many animals,ecology,ecology
+2,134,2,polite,kind,drunk,alcohol,leaving when you benefit from the place,ecology,contaminating nature,ecology,ecology
+2,134,4,helpful,helpful,greedy,greedy,not picking too many berries,ecology,not protecting nature way/path,ecology,ecology
+3,201,1,Modest,modest,drinks,alcohol,Kindle artysh,ritual,breaking branches,ecology,ecology
+3,202,1,religious believing,religion,drinks too much,alcohol,Headwater sanctification,ritual,mutilate/defecate/defile headwaters,ecology,ecology
+3,203,2,helpful,helpful,lazy,lazy,headwaters sanctification,ritual,breaking branches,ecology,ecology
+3,203,3,respectful,respectful,no desire to work,lazy,not killing too many animals,ecology,contaminating nature,ecology,ecology
+3,204,1,pure conscience/pure hearted,good conscience,learning bad things,bad intentions,"sanctification (ovaa, mountain, place, water, taiga, woods, country)",ritual,not looking after the place,ecology,ecology
+3,204,3,disciplined,diciplined,imitation/falsity,untrusworthy,clean,ecology,contaminate/soil,ecology,ecology
+3,206,1,following customs,family,thoughtless,cruel,place sanctification,ritual,destructive,ecology,ecology
+3,207,1,beautiful ,beautiful,drinks,alcohol,incense offering,ritual,Litter,ecology,ecology
+3,207,4,soft,modest,shy/cowardly,cowardice,not losing one's way,moral,kill living animals,ecology,ecology
+3,210,1,soft,modest,impudent,disrespect,believing,belief,muddying up things,ecology,ecology
+3,211,1,honest,honest,liar,untrusworthy,cleaning up after eating,ecology,littering,ecology,ecology
+3,211,2,white conscience,good conscience,drunk,alcohol,food sprinkle,ritual,violating nature,ecology,ecology
+3,213,2,love for family and parents,family,takes care of the widowed,miscellaneous,passing down the rites,family,cutting trees,ecology,ecology
+3,213,3,love of homeland,nation,turning your back on Tuvan people,untrusworthy,NA,NA,contaminating rivers,ecology,ecology
+3,215,2,pure conscience/pure hearted,good conscience,no customs,disrepect,sanctification,ritual,not littering,ecology,ecology
+3,215,3,helpful,helpful,proud of wealth,conceit,milk-tea sprinkle,ritual,not relieving onesself nearby,ecology,ecology
+3,216,1,helpful,helpful,envious,envious,believing,belief,contaminate/soil,ecology,ecology
+3,216,3,Modest,modest,liar,untrusworthy,keeping the place clean,ecology,mutilate/defecate/defile,ecology,ecology
+3,217,1,smart,intelligent,stupid,lacks knowledge,ovaa sanctification,ritual,killing the animals,ecology,ecology
+3,220,1,smart,intelligent,stupid,suck-up,incense offering,ritual,defiling the place,ecology,ecology
+3,220,2,working,hard-working,liar,untrusworthy,tidying up,ecology,littering,ecology,ecology
+3,221,1,Modest,modest,liar,untrusworthy,place sanctification,ritual,dirtying the place,ecology,ecology
+3,225,2,honest,honest,drinks,alcohol,NA,NA,contaminate/soil,ecology,ecology
+3,225,3,love life,family,shy/cowardly,cowardice,NA,NA,cutting trees,ecology,ecology
+3,228,2,articulate,intelligent,liar,untrusworthy,sprinkle milk,ritual,contaminate/soil,ecology,ecology
+3,229,1,knowledgeable/scientific,intelligent,uninspired,apathetic,being good to children,family,desecrating the river water,ecology,ecology
+3,229,3,has a family,family,avoiding agriculture,not connected to nature,not committing misconduct,moral,killing the animals,ecology,ecology
+3,229,4,Doesn’t drink,alcohol,not responsible to family,irresponsible,believing,belief,not protecting nature,ecology,ecology
+1,36,5,"faithful (three-fold path:  Buddha, Dharma, Sangha)",religion,nosy,nosy,"not polluting headwaters, rivers, and lakes",ecology,not greedily taking/damaging berries and pinecones,moral,ecology
+1,36,9,respectful,respectful,lazy path,lazy,NA,NA,taking too many fish,moral,ecology
+1,39,1,hard-working,hard-working,I answered in the 2nd question,miscellaneous,respecting the land,ecology,taking wet [green] wood,moral,ecology
+1,39,4,not going the thieves’ way,not greedy,NA,NA,to prevent fire,fire,taking too many berries and pine cones,moral,ecology
+3,230,4,helpful,helpful,covetousness,covetousness,not pronouncing its name loudly,not being loud,taking too many animals,moral,ecology
+1,7,1,kind-hearted,kind,alchohol,alcohol,offering food to the fire,ritual,making a fire,fire,fire
+1,17,4,industry,hard-working,theft,untrusworthy,NA,NA,making fires,fire,fire
+1,23,2,love for tuvan people,family,alcohol--they devote themselves to it,alcohol,not pollute the land,ecology,fires,fire,fire
+1,36,14,protection of animals,protective of nature,NA,NA,NA,NA,making a fire,fire,fire
+2,121,5,proud,confident,greedy,greedy,NA,NA,making a large fire,fire,fire
+3,207,2,Modest,modest,cruel,cruel,brave,brave,not putting out fires,fire,fire
+3,209,2,soft,modest,smokes,smokes,brave,brave,not putting out fires,fire,fire
+3,220,3,honest,honest,drunk,alcohol,NA,NA,making a large fire,fire,fire
+3,230,3,Modest,modest,envious,envious,not using soap to clean yourself,miscellaneous,not putting out fires,fire,fire
+2,124,1,I don’t know,miscellaneous,Well-raised,miscellaneous,I don’t know,I don't know,I don’t know,I don't know,I don't know
+2,126,1,Doesn’t drink,alcohol,cruel,cruel,I don’t know,I don't know,I don’t know,I don't know,I don't know
+3,208,1,smart,intelligent,cruel,cruel,i don’t know,I don't know,i don’t know,I don't know,I don't know
+3,227,1,doesn't drink,alcohol,lying,untrusworthy,i don’t know,I don't know,i don’t know,I don't know,I don't know
+1,30,1,honest,honest,liar,untrusworthy,incense offering,ritual,illegible,miscellaneous,miscellaneous
+1,1,4,kind,kind,falsity,untrusworthy,NA,NA,making all sorts of bad things,moral,moral
+1,7,3,kindness,kind,theft,untrusworthy,asking permission to hunt/cut trees,respect,ribaldry,moral,moral
+1,7,4,respect,respectful,illegible,miscellaneous,not to talk with a loud voice,not being loud,threatening with smb,moral,moral
+1,7,6,responsible,responsible,cowardice,cowardice,NA,NA,taking a knife,moral,moral
+1,7,7,love for your children,family,treachery,untrusworthy,NA,NA,shooting,moral,moral
+1,12,3,a high spirit,friendly/happy,laziness,lazy,not pollute the nature,ecology,shaming,moral,moral
+1,12,4,love and devotion to family,family,impudent,disrespect,a tradition not to gather all the berries or all the grass (you should leave some of it after gathering),ecology,doing bad things,moral,moral
+1,14,3,NA,NA,NA,NA,"making right sanctification rituals of the land, water and mountain",ritual,swearing and fighting,moral,moral
+1,14,4,NA,NA,NA,NA,NA,NA,not respect their ancestors,moral,moral
+1,18,2,diligence,hard-working,laziness,lazy,"reading invocations to wish good things to own people, to the nature",read,swearing,moral,moral
+1,19,1,respectful,respectful,greediness,greedy,respect for the land spirits,respect,theft ,moral,moral
+1,19,2,kind,kind,envy,envious,not to pollute their places,ecology,murder,moral,moral
+1,19,3,diligence,hard-working,inclination to alcohol,alcohol,NA,NA,falsity,moral,moral
+1,19,4,modest,modest,falsity,untrusworthy,NA,NA,envy,moral,moral
+1,20,1,"love for mother, idolizing mother",family,inclination to alcohol,alcohol,tuvan ceremonies,ritual,"cruel treatment to people, to nature",moral,moral
+1,20,2,industry,hard-working,inabilty for surviving any grief or distress,weak,asking permision from the nature to give her gifts,respect,the evil bowl gets full (bad actions overflowing),moral,moral
+1,28,1,kindness,kind,drinking alcohol,alcohol,a great belief in the land spirits' existence,belief,bad actions of people,moral,moral
+1,36,12,bright smart way/path ,intelligent,black intentions path,bad intentions,NA,NA,thinking bad thoughts while looking toward the sky,moral,moral
+1,36,13,disciplined,diciplined,not knowing history,lacks knowledge,NA,NA,not being helpful with taking river water,moral,moral
+1,36,15,belief that one should always learn,learn,NA,NA,NA,NA,not respecting one’s family and parents,moral,moral
+1,40,1,love of homeland,nation,Arrogant,conceit,morning milk’s sprinkle,ritual,putting your own needs first,moral,moral
+1,41,1,Helpful,helpful,drinks,alcohol,Arzhaan waters sanctification,ritual,untrue to spouse,moral,moral
+1,41,3,energetic (work),hard-working,scrubby/dirty,dirty,prayers for the world,pray,no grace,moral,moral
+1,41,4,cheery/lively/playful,friendly/happy,envious,envious,not breaking stones and branches,ecology,quarreling/fighting,moral,moral
+1,41,5,smart,intelligent,covetousness (???????-??????),covetousness,NA,NA,saying swear words,moral,moral
+2,101,2,helpful,helpful,liar,untrusworthy,NA,NA,"at Taiga-tangdy, not saying swear words",moral,moral
+2,105,2,honest,honest,rude/sharp-tongued,disrespect,"offering chalama, kadak, artysh",ritual,spitting,moral,moral
+2,105,3,helpful,helpful,no desire to work,lazy,"ovaa, ioreel, milk, offering, sanctification",ritual,saying bad things,moral,moral
+2,105,4,Well-behaved-disciplined,well-raised,desires a lot,no self-control,NA,NA,making a scandal of everything,moral,moral
+2,116,2,soft,modest,liar,untrusworthy,being truthful at the place,honest,"not true path, ",moral,moral
+2,116,3,disciplined,diciplined,envious,envious,protection of nature,ecology,not being truthful at the place,moral,moral
+2,116,4,energetic (work),hard-working,desirous,no self-control,fulfilling family's ritual obligations,family,not respecting ancestors,moral,moral
+2,122,2,respecting elders,respectful,quarrrelsom,angry,pray,pray,swearing,moral,moral
+2,130,1,honest,honest,liar,untrusworthy,incense offering,ritual,cursing (bad words),moral,moral
+2,131,3,loves strongly,family,remiss,reckless,"protecting nature, ",ecology,being angry with people,moral,moral
+2,131,4,patient,patient,NA,NA,dirtying nature,ecology,jealousy,moral,moral
+2,132,1,inspired,inspired,fake/two-faced,untrusworthy,pray for the world to be well-raised,pray,to not give offerings to the world,moral,moral
+3,201,4,helpful,helpful,elders respectful not,disrespect,"reading mantras to lamas, ",read,not respectful to lamas,moral,moral
+3,202,5,Modest,modest,not respecting nation,disrespect,praying for homeland,pray,not respecting homeland,moral,moral
+3,204,4,"learned, ",intelligent,tendency toward araga,alcohol,observe (look),miscellaneous,not doing good things,moral,moral
+3,205,1,helpful,helpful,lazy,lazy,Respectful,respect,Liar,moral,moral
+3,205,2,diligent/goal-oriented/headstrong,hard-working,doesn't try new things,apathetic,hopeful/believing,belief,cruel path,moral,moral
+3,205,3,hard-working,hard-working,slow/sluggish,lazy,believing,belief,respectful not,moral,moral
+3,205,4,interested,curious,not attentive,lazy,honest,honest,scrubby/dirty path,moral,moral
+3,205,5,active,active,not respecting one’s self or other people,disrespect,NA,NA,not attentive,moral,moral
+3,206,2,Modest,modest,liar,untrusworthy,"water, ",miscellaneous,covetousness,moral,moral
+3,207,3,Modest,modest,Blabberer,blabberer,putting a stone on the ovaa,ritual,saying bad words,moral,moral
+3,207,5,smart,intelligent,smokes,smokes,putting a stone on the ovaa,ritual,doing bad/saying bad things to them,moral,moral
+3,209,3,beautiful ,beautiful,cruel,cruel,going to the ovaa,ritual,swearing and goofing around,moral,moral
+3,209,5,well-raised,well-raised,shy/cowardly,cowardice,leave a stone on the ovaa,ritual,doing bad/saying bad things to them,moral,moral
+3,210,4,brave ,brave,drunk,alcohol,read Tarina,read,taking stones from the ovaa,moral,moral
+3,212,3,helpful,helpful,need to commit misconduct,bad intentions,stopping at mountain passes,ritual,taking more than needed,moral,moral
+3,216,2,Generous,kind,gossip/slander,gossip,offering food,ritual,stealing,moral,moral
+3,224,2,optimistic,friendly/happy,hostile,reckless,taking care of elders,family,not taking care of elders,moral,moral
+3,229,2,cultivating,cultivating,passion for araga,alcohol,good family,family,steals,moral,moral
+1,1,5,not a smoker,smoking,gossip,gossip,NA,NA,NA,NA,NA
+1,1,6,not a drinker,alcohol,slander,untrusworthy,NA,NA,NA,NA,NA
+1,1,7,love for children,family,stealing,steal,NA,NA,NA,NA,NA
+1,1,8,NA,NA,laziness,lazy,NA,NA,NA,NA,NA
+1,1,9,NA,NA,disrespect,disrespect,NA,NA,NA,NA,NA
+1,1,10,NA,NA,envy,envious,NA,NA,NA,NA,NA
+1,1,11,NA,NA,cruelty,cruel,NA,NA,NA,NA,NA
+1,1,12,NA,NA,greediness,greedy,NA,NA,NA,NA,NA
+1,1,13,NA,NA,cigarrettes,smokes,NA,NA,NA,NA,NA
+1,1,14,NA,NA,dirty,dirty,NA,NA,NA,NA,NA
+1,2,7,hard working,hard-working,theft,untrusworthy,NA,NA,NA,NA,NA
+1,2,8,foresight,looking forward,studpidity,lacks knowledge,NA,NA,NA,NA,NA
+1,2,9,eloquence,intelligent,weak-willed,lazy,NA,NA,NA,NA,NA
+1,2,10,not drinking,alcohol,dull,dull,NA,NA,NA,NA,NA
+1,2,11,industrious,hard-working,mean,cruel,NA,NA,NA,NA,NA
+1,3,1,turn from alcohol,alcohol,alchohol,alcohol,NA,NA,NA,NA,NA
+1,3,2,respect,respectful,drugs,drugs,NA,NA,NA,NA,NA
+1,3,3,not smoking,smoking,cigarrettes,smokes,NA,NA,NA,NA,NA
+1,3,4,not to lie,honest,hard-heartedness,cold,NA,NA,NA,NA,NA
+1,3,5,not to steal,principled,envy,envious,NA,NA,NA,NA,NA
+1,3,6,NA,NA,falsity,untrusworthy,NA,NA,NA,NA,NA
+1,3,7,NA,NA,theft,untrusworthy,NA,NA,NA,NA,NA
+1,3,8,NA,NA,laziness,lazy,NA,NA,NA,NA,NA
+1,3,9,NA,NA,disrespect,disrespect,NA,NA,NA,NA,NA
+1,5,5,foresight,looking forward,NA,NA,not to make a noise/not to cry,not being loud,NA,NA,NA
+1,5,6,optimism,friendly/happy,NA,NA,NA,NA,NA,NA,NA
+1,6,5,constancy,balance,envy,envious,santification rituals of place,ritual,NA,NA,NA
+1,6,6,helpfullness,helpful,NA,NA,NA,NA,NA,NA,NA
+1,6,7,decisiveness,confident,NA,NA,NA,NA,NA,NA,NA
+1,6,8,responsible,responsible,NA,NA,NA,NA,NA,NA,NA
+1,6,9,love for native Tuva,family,NA,NA,NA,NA,NA,NA,NA
+1,6,10,being ready to die for your children,family,NA,NA,NA,NA,NA,NA,NA
+1,7,9,energetic,hard-working,querulousness,lazy,NA,NA,NA,NA,NA
+1,7,10,industrious,hard-working,greediness,greedy,NA,NA,NA,NA,NA
+1,7,11,NA,NA,egoism,conceit,NA,NA,NA,NA,NA
+1,7,12,NA,NA,humiliation,self-abasement,NA,NA,NA,NA,NA
+1,7,13,NA,NA,vainglory,conceit,NA,NA,NA,NA,NA
+1,8,5,love for native land and people,family,captation,conceit,NA,NA,NA,NA,NA
+1,8,6,having a strong relationship with family,family,slyness,untrusworthy,NA,NA,NA,NA,NA
+1,8,7,industrious,hard-working,murder,murder,NA,NA,NA,NA,NA
+1,8,8,hard working,hard-working,disrespect (especially young people disrespecting elderly),disrespect,NA,NA,NA,NA,NA
+1,8,9,NA,NA,absence of religiosity,not religious,NA,NA,NA,NA,NA
+1,9,1,kindness,kind,inclination to alcohol,alcohol,NA,NA,NA,NA,NA
+1,9,2,nice,kind,low level of culture,bad intentions,NA,NA,NA,NA,NA
+1,9,3,patriotic,nation,cruelty,cruel,NA,NA,NA,NA,NA
+1,9,4,honesty,honest,laziness,lazy,NA,NA,NA,NA,NA
+1,9,5,helpfullness,helpful,studpidity,lacks knowledge,NA,NA,NA,NA,NA
+1,9,6,having a strong relationship with family,family,unpunctuality,apathetic,NA,NA,NA,NA,NA
+1,9,7,NA,NA,naivete,lacks knowledge,NA,NA,NA,NA,NA
+1,10,1,modest,modest,NA,NA,NA,NA,NA,NA,NA
+1,10,2,respectful,respectful,NA,NA,NA,NA,NA,NA,NA
+1,10,3,polite,kind,NA,NA,NA,NA,NA,NA,NA
+1,10,4,persistant,hard-working,NA,NA,NA,NA,NA,NA,NA
+1,10,5,having a strong relationship with family,family,NA,NA,NA,NA,NA,NA,NA
+1,11,5,intelligent,intelligent,laziness,lazy,"tidying up, not leaving garbage",ecology,NA,NA,NA
+1,11,6,hatred against shame,principled,lack of purpose,apathetic,"asking permission to gather berries, mushrooms, or to cut the trees",respect,NA,NA,NA
+1,11,7,straightforwardness,honest,hard-heartedness,cold,NA,NA,NA,NA,NA
+1,11,8,not being greedy,not greedy,irresponsible (not to educate children),irresponsible,NA,NA,NA,NA,NA
+1,11,9,kindness,kind,inclination to alcohol,alcohol,NA,NA,NA,NA,NA
+1,11,10,NA,NA,intrepidity of doing anything,reckless,NA,NA,NA,NA,NA
+1,12,5,industrious,hard-working,NA,NA,NA,NA,NA,NA,NA
+1,12,6,educated,intelligent,NA,NA,NA,NA,NA,NA,NA
+1,12,7,love for native land and people,family,NA,NA,NA,NA,NA,NA,NA
+1,15,1,helpful,helpful,drinking alcohol,alcohol,NA,NA,NA,NA,NA
+1,15,2,modest,modest,too much love for money,no self-control,NA,NA,NA,NA,NA
+1,15,3,respect for old people,respectful,greediness,greedy,NA,NA,NA,NA,NA
+1,15,4,help for younger people,helpful,not helpful,lazy,NA,NA,NA,NA,NA
+1,15,5,resposibility,responsible,not love own children,no family connection,NA,NA,NA,NA,NA
+1,15,6,love for children,family,NA,NA,NA,NA,NA,NA,NA
+1,16,1,NA,NA,murder,murder,sanctification rituals,ritual,NA,NA,NA
+1,16,2,NA,NA,theft,untrusworthy,burnt offerings rituals (incense),fire/ritual,NA,NA,NA
+1,16,3,NA,NA,alcohol,alcohol,reading invocations,read,NA,NA,NA
+1,16,4,NA,NA,falsity,untrusworthy,praying,pray,NA,NA,NA
+1,16,5,NA,NA,making bad things,bad intentions,reading mantras and tarinas,read,NA,NA,NA
+1,16,6,NA,NA,hard-heartedness,cold,NA,NA,NA,NA,NA
+1,17,5,love for native people and strong relationships with relatives,family,drinking alcohol,alcohol,NA,NA,NA,NA,NA
+1,18,3,curiosity,curious,greediness,greedy,NA,NA,NA,NA,NA
+1,18,4,kindness,kind,falsity,untrusworthy,NA,NA,NA,NA,NA
+1,18,5,helpful,helpful,envy,envious,NA,NA,NA,NA,NA
+1,18,6,NA,NA,captation,conceit,NA,NA,NA,NA,NA
+1,18,7,NA,NA,"self-abasement, self-disparagement",self-abasement,NA,NA,NA,NA,NA
+1,18,8,NA,NA,cowardice,cowardice,NA,NA,NA,NA,NA
+1,19,5,purposefulness,purposefulness,murder,murder,NA,NA,NA,NA,NA
+1,20,3,good relationship with relatives,family,envy,envious,NA,NA,NA,NA,NA
+1,20,4,courage,brave,treachery,untrusworthy,NA,NA,NA,NA,NA
+1,20,5,modest,modest,onsonscientiousness,not thoughtful,NA,NA,NA,NA,NA
+1,21,1,intelligent,intelligent,sly,untrusworthy,NA,NA,NA,NA,NA
+1,21,2,kind,kind,greedy,greedy,NA,NA,NA,NA,NA
+1,21,3,helpful,helpful,cruelty,cruel,NA,NA,NA,NA,NA
+1,21,4,modest,modest,captation,conceit,NA,NA,NA,NA,NA
+1,21,5,frank,honest,flippant,disrespect,NA,NA,NA,NA,NA
+1,21,6,NA,NA,cowardice,cowardice,NA,NA,NA,NA,NA
+1,21,7,NA,NA,vainglory,conceit,NA,NA,NA,NA,NA
+1,21,8,NA,NA,envy,envious,NA,NA,NA,NA,NA
+1,22,1,good  ,good  ,NA,NA,NA,NA,NA,NA,NA
+1,22,2,kind,kind,NA,NA,NA,NA,NA,NA,NA
+1,22,3,intelligent,intelligent,NA,NA,NA,NA,NA,NA,NA
+1,23,4,NA,NA,laziness,lazy,NA,NA,NA,NA,NA
+1,23,5,NA,NA,"they leave their children, don't pay attention to them",no family connection,NA,NA,NA,NA,NA
+1,24,4,purposefulness,purposefulness,cruelty,cruel,NA,NA,NA,NA,NA
+1,24,5,NA,NA,sly,untrusworthy,NA,NA,NA,NA,NA
+1,25,2,kind-heartedness,kind,falsity,untrusworthy,sanctification rituals,ritual,NA,NA,NA
+1,25,3,keeping promises,trustworthy,empty-headedness,lacks knowledge,food burning,ritual,NA,NA,NA
+1,25,4,hard-working,hard-working,greediness,greedy,NA,NA,NA,NA,NA
+1,25,5,modest,modest,gossip,gossip,NA,NA,NA,NA,NA
+1,25,6,respectful,respectful,sly,untrusworthy,NA,NA,NA,NA,NA
+1,25,7,NA,NA,nervous; irascibility,cowardice,NA,NA,NA,NA,NA
+1,26,1,costant,balance,drinking alcohol,alcohol,NA,NA,NA,NA,NA
+1,26,2,modest,modest,smoking cigarrettes,smokes,NA,NA,NA,NA,NA
+1,26,3,well-bred,well-raised,NA,NA,NA,NA,NA,NA,NA
+1,27,3,industry,hard-working,irascibility,angry,NA,NA,NA,NA,NA
+1,27,4,openness,friendly/happy,dependent on other people's opinions,covetousness,NA,NA,NA,NA,NA
+1,27,5,love for relatives,family,disobedient,disrespect,NA,NA,NA,NA,NA
+1,28,3,respectful,respectful,falsity,untrusworthy,NA,NA,NA,NA,NA
+1,28,4,respecting older and younger people,respectful,theft,untrusworthy,NA,NA,NA,NA,NA
+1,28,5,"love for beautiful, good actions",miscellaneous,not attentive/not careful with each other,careless,NA,NA,NA,NA,NA
+1,28,6,industry,hard-working,unemployed,lazy,NA,NA,NA,NA,NA
+1,28,7,striving for good things,ambitious,captation,conceit,NA,NA,NA,NA,NA
+1,28,8,NA,NA,self-abasement before people of other nations,self-abasement,NA,NA,NA,NA,NA
+1,29,6,illegible,miscellaneous,cruel,cruel,NA,NA,NA,NA,NA
+1,29,7,energetic (work),hard-working,theft,untrusworthy,NA,NA,NA,NA,NA
+1,29,8,joke,friendly/happy,lazy,lazy,NA,NA,NA,NA,NA
+1,29,9,patient,patient,doesn’t grow,apathetic,NA,NA,NA,NA,NA
+1,29,10,helpful,helpful,doesn't try new things,apathetic,NA,NA,NA,NA,NA
+1,30,2,pure conscience/pure hearted,good conscience,theft,untrusworthy,ovaa sanctification,ritual,NA,NA,NA
+1,30,3,respectful,respectful,drunk,alcohol,sprinkle milk,ritual,NA,NA,NA
+1,30,4,NA,NA,irresponsible,irresponsible,NA,NA,NA,NA,NA
+1,31,1,knows Tyvan language,intelligent,drinks,alcohol,NA,NA,NA,NA,NA
+1,31,2,knows Tyvan customs,intelligent,NA,NA,NA,NA,NA,NA,NA
+1,31,3,"Buddhist, knows the yellow religion well",religion,NA,NA,NA,NA,NA,NA,NA
+1,32,1,NA,NA,NA,NA,believing,belief,NA,NA,NA
+1,33,4,"well-behaved, disciplined way",well-raised,NA,alcohol,NA,NA,NA,NA,NA
+1,33,5,"pure way, not drinking araga",alcohol,drinking araga,untrusworthy,NA,NA,NA,NA,NA
+1,33,6,tidy,clean,dishonest with family,angry,NA,NA,NA,NA,NA
+1,33,7,honorable,honorable,"hot tempered angry, cruel",NA,NA,NA,NA,NA,NA
+1,33,8,not interesting,interesting,NA,NA,NA,NA,NA,NA,NA
+1,33,9,pure conscience/pure hearted,good conscience,NA,NA,NA,NA,NA,NA,NA
+1,33,10,devoted to family,family,NA,NA,NA,NA,NA,NA,NA
+1,33,11,brave ,brave,NA,NA,NA,NA,NA,NA,NA
+1,34,3,smart,intelligent,NA,NA,not polluting headwaters,ecology,NA,NA,NA
+1,34,4,honest,honest,NA,NA,not fighting,moral,NA,NA,NA
+1,34,5,disciplined,diciplined,NA,NA,not drinking alcohol,alcohol,NA,NA,NA
+1,34,6,sights are high,ambitious,NA,NA,NA,NA,NA,NA,NA
+1,34,7,skilled,adroit,NA,NA,NA,NA,NA,NA,NA
+1,36,16,,,,,,,NA,NA,NA
+1,38,1,Smart,intelligent,cruel,cruel,NA,NA,NA,NA,NA
+1,38,2,Honest,honest,Ignorant/wild,miscellaneous,NA,NA,NA,NA,NA
+1,38,3,Energetic (work),hard-working,Lazy,lazy,NA,NA,NA,NA,NA
+1,38,4,Modest,modest,Drinks,alcohol,NA,NA,NA,NA,NA
+1,38,5,respecting one’s culture and history,respectful,NA,NA,NA,NA,NA,NA,NA
+1,38,6,Helpful,helpful,NA,NA,NA,NA,NA,NA,NA
+1,39,5,need to commit misconduct,miscellaneous,NA,NA,pray for the arzhaan,pray,NA,NA,NA
+1,39,6,respectful of friends’ happiness,respectful,NA,NA,ovaa sanctification,ritual,NA,NA,NA
+1,39,7,listen to parents,family,NA,NA,Bull sanctification,ritual,NA,NA,NA
+1,39,8,faithful to spouse,family,NA,NA,NA,NA,NA,NA,NA
+1,39,9,repay debt to ancestors,family,NA,NA,NA,NA,NA,NA,NA
+1,39,10,abstaining from alcohol,alcohol,NA,NA,NA,NA,NA,NA,NA
+1,40,2,Honest,honest,rude/sharp-tongued,disrespect,feeding the fire,ritual,NA,NA,NA
+1,40,3,Hard-working,hard-working,Drunk,alcohol,not dirtying river water,ecology,NA,NA,NA
+1,40,4,Principled,principled,Blabberer,blabberer,keeping the place clean,ecology,NA,NA,NA
+1,40,5,Well-raised,well-raised,liar,untrusworthy,good way/path for people,moral,NA,NA,NA
+1,40,6,Generous,kind,cruel,cruel,NA,NA,NA,NA,NA
+1,40,7,Well-behaved,well-raised,black intentions,bad intentions,NA,NA,NA,NA,NA
+1,40,8,Modest,modest,NA,NA,NA,NA,NA,NA,NA
+1,41,6,beautiful ,beautiful,NA,NA,NA,NA,NA,NA,NA
+1,41,7,handsome/well-proportioned,beautiful,NA,NA,NA,NA,NA,NA,NA
+1,41,8,hard-working,hard-working,NA,NA,NA,NA,NA,NA,NA
+1,41,9,Well-behaved-disciplined,well-raised,NA,NA,NA,NA,NA,NA,NA
+2,101,5,good conscience,good conscience,lazy path,lazy,NA,NA,NA,NA,NA
+2,102,3,pure conscience/pure hearted,good conscience,desires a lot,no self-control,making a sacrifice/offering,ritual,NA,NA,NA
+2,102,4,believing,religion,two-faced,untrusworthy,prayer to the taiga,pray,NA,NA,NA
+2,102,5,brave ,brave,drinks,alcohol,NA,NA,NA,NA,NA
+2,102,6,pure conscience/pure hearted,good conscience,Blabberer,blabberer,NA,NA,NA,NA,NA
+2,102,7,NA,NA,not honest,untrusworthy,NA,NA,NA,NA,NA
+2,103,1,energetic (work),hard-working,cruel,cruel,praying at sacred places,pray,NA,NA,NA
+2,103,2,brave ,brave,suck-up/ass-kiss,suck-up,"burning incense for rivers, water, arzhaan",fire/ritual,NA,NA,NA
+2,103,3,Well-behaved-disciplined,well-raised,back-biting,untrusworthy,burning incense,fire/ritual,NA,NA,NA
+2,103,4,intelligent,intelligent,lazy,lazy,"pray to the gods, at temples",pray,NA,NA,NA
+2,103,5,respectful,respectful,envious,envious,reciting prayers at sacred places,pray,NA,NA,NA
+2,103,6,love of homeland,nation,NA,NA,being faithful,belief,NA,NA,NA
+2,105,9,hard-working,hard-working,steal,steal,NA,NA,NA,NA,NA
+2,105,10,energetic (work)-helpful,hard-working,liar,untrusworthy,NA,NA,NA,NA,NA
+2,105,11,noble,principled,shy/cowardly,cowardice,NA,NA,NA,NA,NA
+2,105,12,NA,NA,stupid,lacks knowledge,NA,NA,NA,NA,NA
+2,105,13,NA,NA,think of ones self,conceit,NA,NA,NA,NA,NA
+2,105,14,NA,NA,Arrogant,conceit,NA,NA,NA,NA,NA
+2,105,15,NA,NA,angry,angry,NA,NA,NA,NA,NA
+2,116,6,adroit,adroit,NA,NA,NA,NA,NA,NA,NA
+2,118,3,honest,honest,greediness,greedy,ovaa sanctification,ritual,NA,NA,NA
+2,118,4,greediness not,not greedy,not respecting parents’ and family’s rites,disrespect,cleaning up ovaa,ecology,NA,NA,NA
+2,118,5,respecting parents and family’s rites,respectful,NA,NA,NA,NA,NA,NA,NA
+2,119,4,love of homeland,nation,not knowing homeland’s language,lacks knowledge,NA,NA,NA,NA,NA
+2,119,5,respectful way/path.,respectful,NA,NA,NA,NA,NA,NA,NA
+2,120,1,Modest,modest,lazy,lazy,NA,NA,NA,NA,NA
+2,120,2,smart,intelligent,theft,untrusworthy,NA,NA,NA,NA,NA
+2,120,3,NA,NA,cruel,cruel,NA,NA,NA,NA,NA
+2,120,4,NA,NA,scrubby/dirty,dirty,NA,NA,NA,NA,NA
+2,121,6,strong relationships,friendly/happy,know-it-all,conceit,NA,NA,NA,NA,NA
+2,121,7,respectful,respectful,NA,NA,NA,NA,NA,NA,NA
+2,121,8,strong willed,hard-working,NA,NA,NA,NA,NA,NA,NA
+2,121,9,inspired,inspired,NA,NA,NA,NA,NA,NA,NA
+2,122,5,mild-mouthed,miscellaneous,NA,NA,NA,NA,NA,NA,NA
+2,122,6,good-natured/friendly manner,friendly/happy,NA,NA,NA,NA,NA,NA,NA
+2,123,3,consistently principled with family,family,no family,no family connection,don’t drink a lot of araga,no alcohol,NA,NA,NA
+2,123,4,good parents,family,doesn’t help anyone,lazy,to litter,ecology,NA,NA,NA
+2,123,5,love for parents,family,steals,steal,NA,NA,NA,NA,NA
+2,123,6,NA,NA,doesn’t help parents,lazy,NA,NA,NA,NA,NA
+2,125,5,respecting big people,respectful,doesn’t know Tuvan customs/rites,lacks knowledge,NA,NA,NA,NA,NA
+2,125,6,respect for homeland and protection of nature; ,respectful,greediness,greedy,NA,NA,NA,NA,NA
+2,125,7,greediness not,not greedy,envious,envious,NA,NA,NA,NA,NA
+2,125,8,respectful of family’s customs/rites,respectful,boastful,conceit,NA,NA,NA,NA,NA
+2,126,2,doesn’t smoke,smoking,drinks,alcohol,NA,NA,NA,NA,NA
+2,126,3,honest,honest,look down on your peers,conceit,NA,NA,NA,NA,NA
+2,126,4,responsible,responsible,only looking out for yourself,conceit,NA,NA,NA,NA,NA
+2,126,5,well-raised,well-raised,fake/two-faced,untrusworthy,NA,NA,NA,NA,NA
+2,126,6,NA,NA,envious,envious,NA,NA,NA,NA,NA
+2,126,7,NA,NA,liar,untrusworthy,NA,NA,NA,NA,NA
+2,126,8,NA,NA,scrubby/dirty,dirty,NA,NA,NA,NA,NA
+2,127,1,"Polite, honest, religious, observes customs, doesn’t have bad ways (doesn’t drink, doesn’t smoke)",miscellaneous,NA,NA,Sanctification,ritual,NA,NA,NA
+2,128,4,cheery/lively/playful-happy,friendly/happy,steals,steal,NA,NA,NA,NA,NA
+2,128,5,hard-working,hard-working,NA,NA,NA,NA,NA,NA,NA
+2,129,3,energetic (work)-adroit,hard-working,drinks,alcohol,NA,NA,NA,NA,NA
+2,129,4,mindful,mindful,steals,steal,NA,NA,NA,NA,NA
+2,129,5,good-natured/friendly ,friendly/happy,NA,NA,NA,NA,NA,NA,NA
+2,130,3,envious not,not greedy,envious,envious,NA,NA,NA,NA,NA
+2,130,4,inspired,inspired,greedy,greedy,NA,NA,NA,NA,NA
+2,130,5,cheery/lively/playful-happy,friendly/happy,suck-up/ass-kiss,suck-up,NA,NA,NA,NA,NA
+2,130,6,driven,hard-working,look down on your peers,conceit,NA,NA,NA,NA,NA
+2,130,7,NA,NA,boastful,conceit,NA,NA,NA,NA,NA
+2,131,5,happy,happy,NA,NA,NA,NA,NA,NA,NA
+2,131,6,energetic (work),hard-working,NA,NA,NA,NA,NA,NA,NA
+2,132,2,hard-working,hard-working,envious,envious,NA,NA,NA,NA,NA
+2,132,3,energetic (work),hard-working,forceful,forceful,NA,NA,NA,NA,NA
+2,132,4,repay the debt to ancestors,family,drunk,alcohol,NA,NA,NA,NA,NA
+2,132,5,pass on traditions to children,family,theft,untrusworthy,NA,NA,NA,NA,NA
+2,132,6,NA,NA,cunning,untrusworthy,NA,NA,NA,NA,NA
+2,133,2,helpful,helpful,lazy,lazy,doing prayers,pray,NA,NA,NA
+2,133,3,doesn't give up,hard-working,liar,untrusworthy,NA,NA,NA,NA,NA
+2,133,4,energetic,hard-working,liar,untrusworthy,NA,NA,NA,NA,NA
+2,133,5,kind,kind,takes more than needed,blabberer,NA,NA,NA,NA,NA
+2,133,6,Well-behaved-disciplined,well-raised,uses other people,untrusworthy,NA,NA,NA,NA,NA
+2,133,7,careful of one's self,self-helping,cruel,cruel,NA,NA,NA,NA,NA
+2,133,8,diligent/goal-oriented/headstrong,hard-working,NA,NA,NA,NA,NA,NA,NA
+2,133,9,happy-cheery/lively/playful,happy,NA,NA,NA,NA,NA,NA,NA
+2,133,10,honest,honest,NA,NA,NA,NA,NA,NA,NA
+2,133,11,devoted  ,religion,NA,NA,NA,NA,NA,NA,NA
+2,134,5,trustworthy,trustworthy,loving oneself,conceit,not killing too many animals,ecology,NA,NA,NA
+2,134,6,well-behaved,well-raised,greedy,greedy,NA,NA,NA,NA,NA
+2,134,7,NA,NA,derisive,derisive,NA,NA,NA,NA,NA
+2,134,8,NA,NA,suck-up/ass-kiss,suck-up,NA,NA,NA,NA,NA
+2,135,1,love for homeland,family,drinks,alcohol,NA,NA,NA,NA,NA
+2,135,2,"for parents, devotion to family",family,smokes,smokes,NA,NA,NA,NA,NA
+2,135,3,smart/bright,intelligent,need to steal,greedy,NA,NA,NA,NA,NA
+2,135,4,honest,honest,look down on your peers,conceit,NA,NA,NA,NA,NA
+2,135,5,NA,NA,not respecting customs/rites,disrespect,NA,NA,NA,NA,NA
+2,135,6,NA,NA,lazy,lazy,NA,NA,NA,NA,NA
+2,135,7,NA,NA,doesn't pursue knowledge,apathetic,NA,NA,NA,NA,NA
+3,202,6,self-helping,self-helping,NA,NA,NA,NA,NA,NA,NA
+3,203,4,interesting,interesting,no desire to know more,lazy,not taking stones/branches from ovaa,not being loud,NA,NA,NA
+3,203,5,devoted to your homeland,nation,impudent,disrespect,NA,NA,NA,NA,NA
+3,203,6,NA,NA,not respecting children and grandparents,disrespect,NA,NA,NA,NA,NA
+3,204,6,talented,talented,not studious/industrious,lazy,NA,NA,NA,NA,NA
+3,204,7,NA,NA,lazy,lazy,NA,NA,NA,NA,NA
+3,204,8,NA,NA,envious,envious,NA,NA,NA,NA,NA
+3,205,6,NA,NA,envious,envious,NA,NA,NA,NA,NA
+3,206,4,respectful,respectful,stupid,lacks knowledge,NA,NA,NA,NA,NA
+3,206,5,NA,NA,drunk,alcohol,NA,NA,NA,NA,NA
+3,208,2,beautiful ,beautiful,shy/cowardly,cowardice,NA,NA,NA,NA,NA
+3,208,3,Modest,modest,liar,untrusworthy,NA,NA,NA,NA,NA
+3,208,4,soft,modest,NA,NA,NA,NA,NA,NA,NA
+3,208,5,disciplined,diciplined,NA,NA,NA,NA,NA,NA,NA
+3,209,6,smart,intelligent,NA,NA,NA,NA,NA,NA,NA
+3,209,7,brave,brave,NA,NA,NA,NA,NA,NA,NA
+3,210,6,Modest,modest,NA,NA,NA,NA,NA,NA,NA
+3,210,7,smart,intelligent,NA,NA,NA,NA,NA,NA,NA
+3,210,8,energetic (work),hard-working,NA,NA,NA,NA,NA,NA,NA
+3,210,9,wise,intelligent,NA,NA,NA,NA,NA,NA,NA
+3,210,10,art-skilled,adroit,NA,NA,NA,NA,NA,NA,NA
+3,211,3,helpful,helpful,envious,envious,not violating/disturbing nature,ecology,NA,NA,NA
+3,211,4,respectful,respectful,not respectful,disrespect,NA,NA,NA,NA,NA
+3,211,5,playful/fun,friendly/happy,angry,angry,NA,NA,NA,NA,NA
+3,211,6,NA,NA,impatient,impatient,NA,NA,NA,NA,NA
+3,212,4,Modest,modest,takes more than needed,blabberer,going to the ovaa,ritual,NA,NA,NA
+3,212,5,love for children,family,NA,NA,NA,NA,NA,NA,NA
+3,213,4,love your wife and daughter,family,huge desires,no self-control,NA,NA,NA,NA,NA
+3,216,5,friendly,friendly/happy,cruel,cruel,NA,NA,NA,NA,NA
+3,216,6,NA,NA,suck-up/ass-kiss,suck-up,NA,NA,NA,NA,NA
+3,217,4,cultivating,cultivating,cruel,cruel,NA,NA,NA,NA,NA
+3,217,5,helpful,helpful,suck-up/ass-kiss,suck-up,NA,NA,NA,NA,NA
+3,218,1,Generous,kind,tendency toward alcohol,alcohol,NA,NA,NA,NA,NA
+3,218,2,helpful,helpful,envious,envious,NA,NA,NA,NA,NA
+3,218,3,"bright head, smart",intelligent,doesn't know traditions,lacks knowledge,NA,NA,NA,NA,NA
+3,218,4,happy,happy,derisive,derisive,NA,NA,NA,NA,NA
+3,219,2,brave ,brave,envious,envious,believing,belief,NA,NA,NA
+3,219,3,articulate,intelligent,liar,untrusworthy,NA,NA,NA,NA,NA
+3,219,4,faithfulness,family,cruel,cruel,NA,NA,NA,NA,NA
+3,219,5,smart,intelligent,NA,NA,NA,NA,NA,NA,NA
+3,220,4,responsible,responsible,lazy,lazy,NA,NA,NA,NA,NA
+3,220,5,NA,NA,not responsible,irresponsible,NA,NA,NA,NA,NA
+3,221,2,inspired,inspired,shy/cowardly,cowardice,incense offering,ritual,NA,NA,NA
+3,221,3,open disposition,friendly/happy,black intentions,bad intentions,read mantras,read,NA,NA,NA
+3,221,4,honest,honest,envious,envious,NA,NA,NA,NA,NA
+3,223,2,Generous,kind,smokes,smokes,praying,pray,NA,NA,NA
+3,223,3,respectful,respectful,"now that there are homeless people, not teaching the Tuvan ways",NA,NA,NA,NA,NA,NA
+3,224,5,pure conscience/pure hearted,good conscience,hot blooded,angry,NA,NA,NA,NA,NA
+3,224,6,respectful,respectful,harebrained,lacks knowledge,NA,NA,NA,NA,NA
+3,224,7,NA,NA,no customs,disrepct,NA,NA,NA,NA,NA
+3,225,5,brave,brave,NA,NA,NA,NA,NA,NA,NA
+3,226,2,brave ,brave,lazy,lazy,NA,NA,NA,NA,NA
+3,226,3,helpful,helpful,liar,untrusworthy,NA,NA,NA,NA,NA
+3,226,4,respectful,respectful,fake/two-faced,untrusworthy,NA,NA,NA,NA,NA
+3,226,5,wise,intelligent,greedy,greedy,NA,NA,NA,NA,NA
+3,226,6,not rude/sharp-tongued,respectful,suck-up/ass-kiss,suck-up,NA,NA,NA,NA,NA
+3,226,7,helpful,helpful,covetousness,covetousness,NA,NA,NA,NA,NA
+3,226,8,NA,NA,careless with words,blabberer,NA,NA,NA,NA,NA
+3,226,9,NA,NA,back-biting,untrusworthy,NA,NA,NA,NA,NA
+3,228,3,helpful,helpful,lazy,lazy,believing,belief,NA,NA,NA
+3,228,4,hard-working,hard-working,loudmouthed,blabberer,NA,NA,NA,NA,NA
+3,228,5,soft,modest,NA,NA,NA,NA,NA,NA,NA
+3,229,5,doesn’t smoke,smoking,no descendent,no family connection,making a sacrifice to the world,ritual,NA,NA,NA
+3,229,6,not commit misconduct,not bad,"parasite, ",parasite,NA,NA,NA,NA,NA
+3,229,7,NA,NA,vagabond,no family connection,NA,NA,NA,NA,NA
+3,230,5,sensitive to others,kind,lazy,lazy,NA,NA,NA,NA,NA
+3,230,6,NA,NA,dark conscience/black hearted,bad conscience,NA,NA,NA,NA,NA
+1,1,1,respectful,respectful,alcohol,alcohol,praying,pray,noise,noise,noisy
+1,2,4,modest,modest,alchohol,alcohol,taking care of nature and animals,ecology,making a noise,noise,noisy
+1,4,2,purposefulness,purposefulness,slyness,untrusworthy,respect,respect,making a noise,noise,noisy
+1,5,3,helping,helpful,cruelty,cruel,cleaning/tidying up,ecology,making a noise,noise,noisy
+1,7,5,industrious,hard-working,falsity,untrusworthy,praying to the land and to the sky,pray,singing when drunk,noise,noisy
+1,24,2,kindness,kind,falsity,untrusworthy,food burning (offering food to the fire spirit),ritual,"crying, making noise",noise,noisy
+1,36,1,love for homeland,family,drunk path,alcohol,prayers for people,pray,making noises,noise,noisy
+1,36,3,good conscience,good conscience,not honest with family,untrusworthy,sprinkle milk with our mothers'/grandmothers' tos karak,ritual,spend the night at the headwaters,noise,noisy
+3,201,5,hospitable (respectful),friendly/happy,irresponsible,irresponsible,"Tarina recitation, ",pray,screaming loudly,noise,noisy
+3,204,2,respectful,respectful,stupid,lacks knowledge,protect nature,ecology,making a disturbance,noise,noisy
+3,210,3,well-raised,well-raised,lazy,lazy,making sacrifice at mountain pass,ritual,speaking loudly,noise,noisy
+3,215,1,self-helping,self-helping,envious,envious,read ioreel,read,not making noise,noise,noisy
+3,230,2,respectful,respectful,suck-up/ass-kiss,suck-up,offering food,ritual,saying its name loudly,noise,noisy
+1,29,5,laughter,friendly/happy,thinks of one’s self,conceit,NA,NA,not giving food,moral,ritual
+2,119,3,protection of nature way/path,protective of nature,not protecting nature,not connected to nature,stopping at mountain passes,ritual,taking money from the ovaa,moral,ritual
+3,201,6,close to relatives,family,not organized,disorganized,give food to gods,ritual,not offering food to gods,moral,ritual
+3,217,2,honest,honest,liar,untrusworthy,incense offering,ritual,taking santified stones/branches,moral,ritual
+3,225,1,Modest,modest,liar,untrusworthy,giving white-food,ritual,araga sprinkle,ritual,ritual
+1,2,6,intelligent,intelligent,hard-heartedness,cold,to inherit to new generation/teaching them,family,not stoping at ovaas,ritual errors,ritual
+1,4,4,kindness,kind,boastful,conceit,praying,pray,not making sanctification,ritual errors,ritual
+1,4,6,helping,helpful,not keeping a promise,untrusworthy,cleaning/tidying up,ecology,not stoping at ovaas,ritual errors,ritual
+1,5,2,respect,respectful,hard-heartedness,cold,santification rituals of place,ritual,not making sanctification,ritual errors,ritual
+1,6,2,modest,modest,captation,conceit,not to pollute,ecology,not making sanctification,ritual errors,ritual
+1,6,4,having a strong relationship with family,family,hard-heartedness,cold,making stops at ovaas,ritual,not to offer food,ritual errors,ritual
+1,14,5,NA,NA,NA,NA,NA,NA,not make the sanctification rituals correctly,ritual errors,ritual
+1,36,11,not greedy,not greedy,always wanting whatever one sees,no self-control,NA,NA,"not saying bad words, not doing the cruel path",ritual errors,ritual
+2,116,5,brave ,brave,suck-up/ass-kiss,suck-up,being honest,honest,not observing Tuvan customs,ritual errors,ritual
+2,125,4,love for family and clan,family,disregards relatives,disrespect,NA,NA,not burning incense,ritual errors,ritual
+2,129,1,strong/athletic,hard-working,lazy,lazy,not polutting/defiling the place,ecology,not doing the sanctifications,ritual errors,ritual
+2,129,2,soft,modest,scrubby/dirty,dirty,NA,NA,making errors in ritual,ritual errors,ritual
+2,133,1,keeps promises,trustworthy,tendency toward araga,alcohol,stopping at mountain passes,ritual,stopping at mountain passes and sprinkling araga,ritual errors,ritual
+3,202,2,Doesn’t drink,alcohol,not religious,not religious,sprinkle milk,ritual,making errors in ritual,ritual errors,ritual
+3,202,3,working,hard-working,lazy,lazy,ovaa sanctification,ritual,not sanctifying ovaa,ritual errors,ritual
+3,204,5,friendly,friendly/happy,apathetic,apathetic,NA,NA,not doing rituals,ritual errors,ritual
+3,206,3,smart,intelligent,impudent,disrespect,"people to sanctify Taiga-Tangdy (to protect, observe, forests)",ecology,not known customs,ritual errors,ritual
+3,209,4,Modest,modest,Blabberer,blabberer,hang chalama,ritual,not minding the lives of animals,ritual errors,ecology
+3,212,1,working,hard-working,Drinks path,alcohol,Offering food,ritual,not doing sanctifications,ritual errors,ritual
+3,212,2,studious/industrious,hard-working,thief path,untrusworthy,respecting the cher eezi,respect,not stopping at the place,ritual errors,ritual
+3,219,1,honest,honest,covetousness,covetousness,stop at ovaa,ritual,not doing the sanctifications,ritual errors,ritual
+3,223,1,helpful,helpful,drinks,alcohol,sanctification,ritual,not doing the sanctifications,ritual errors,ritual
+3,224,4,looking ahead,family,impudent,disrespect,good fortune,miscellaneous,not performing rituals,ritual errors,ritual
+3,226,1,inspired,inspired,drunk,alcohol,doing the sanctification rites,ritual,not doing the sanctification rites,ritual errors,ritual
+2,105,7,generous,kind,covetousness,covetousness,NA,NA,having sex near the ovaa,sex,ritual
